@@ -88,7 +88,7 @@ EMD563-Rule-Based-T2D/
 
 **Requirements:** Python 3.11 or 3.12, with packages listed in `requirements.txt`. Python's standard library is sufficient for the core evaluation; `matplotlib` supports the report figures and `streamlit`/`pandas` support the UI.
 
-You may use an **Conda environment**; For example, if your environment is already named `emd563`:
+You may use an **Conda environment**;  For example, if your environment is already named `emd563`:
 
 ```bash
 conda activate emd563
