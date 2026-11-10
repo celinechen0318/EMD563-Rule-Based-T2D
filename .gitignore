@@ -1,0 +1,39 @@
+# Python and environment artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+EMD563_venv/
+*.egg-info/
+
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS/editor
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+.vscode/
+.idea/
+
+# Local SQLite and transient runtime files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+
+# Regenerated study outputs (frozen original outputs remain tracked)
+outputs/reproduced_*/
+outputs/tmp_*/

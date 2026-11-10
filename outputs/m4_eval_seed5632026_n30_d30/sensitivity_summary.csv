@@ -1,0 +1,7 @@
+scenario,seed,patients,readings,injected_labels,missing_glucose_probability,missing_timing_probability,group_mix,decision_records,pushed_messages,mean_pushed_per_patient_day,p95_pushed_per_patient_day,under70_readings,under70_with_safety_push,nonlow_with_low_alert,over250_readings,over250_with_exercise_prompt
+baseline,5632026,30,2700,8,0.008,0.004,0.1;0.35;0.35;0.2,1248,841,0.9344,2,5,5,0,5,0
+alternative_seed_21,21,30,2700,8,0.008,0.004,0.1;0.35;0.35;0.2,1011,581,0.6456,2,6,6,0,4,0
+alternative_seed_99,99,30,2700,8,0.008,0.004,0.1;0.35;0.35;0.2,1320,743,0.8256,2,16,16,0,7,0
+without_injected_cases,5632026,30,2700,0,0.008,0.004,0.1;0.35;0.35;0.2,1240,837,0.93,2,3,3,0,4,0
+higher_missingness,5632026,30,2700,8,0.025,0.012,0.1;0.35;0.35;0.2,1303,838,0.9311,2,5,5,0,5,0
+alternative_group_mix,5632026,30,2700,8,0.008,0.004,0.05;0.15;0.35;0.45,1312,794,0.8822,2,2,2,0,9,0

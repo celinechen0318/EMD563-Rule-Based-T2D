@@ -1,0 +1,55 @@
+{
+  "assumptions": [
+    "All participants, disease severities and values are synthetic, not empirically calibrated.",
+    "Health-status group is derived from synthetic functional, cognitive and comorbidity fields.",
+    "Patient intercept, daily AR(1) residual and meal-time effects generate correlated readings.",
+    "The AR coefficient (0.72), means, spreads and event probabilities are project assumptions.",
+    "Individual action eligibility is simulated and is not a clinical exercise clearance.",
+    "Labels only identify deliberate generator modifications; they are not clinical ground truth.",
+    "The generator does not incorporate rule-engine outputs or validate intervention safety."
+  ],
+  "days": 30,
+  "expected_injections_if_days_ge_26": 8,
+  "files_sha256": {
+    "profiles.jsonl": "48fb31800e57b165ae5df7e712392433562917322365bccb85697a1e36fd2e2f",
+    "readings.csv": "b4945d53c55f2ffdf85bef5a5de85c75dbda0dd7a972dca15cc149d5815c6dba",
+    "readings.jsonl": "01646f28f304d635eb140cb80118a2192235231e7eca12ad30060044bb6ed1d3",
+    "scenario_labels.csv": "69644f2d4ba842fd0b84c1bf6cdc5ea6abb4eac7a64ac9fa01eaec5df9895663"
+  },
+  "generation_settings": {
+    "group_mix": [
+      0.1,
+      0.35,
+      0.35,
+      0.2
+    ],
+    "inject_scenarios": true,
+    "missing_glucose_probability": 0.008,
+    "missing_timing_probability": 0.004
+  },
+  "generator_version": "synthetic-m3-v1",
+  "groups": {
+    "complex": 11,
+    "healthy": 10,
+    "standard": 3,
+    "very_complex": 6
+  },
+  "injected_scenarios": {
+    "above_target_plus_high_bp": 1,
+    "below_target_not_hypo": 1,
+    "confusion_plus_low": 1,
+    "hypo_plus_missed": 1,
+    "marked_high_sedentary": 1,
+    "missing_glucose": 1,
+    "repeat_bp_am": 1,
+    "repeat_bp_pm": 1
+  },
+  "missing_glucose": 17,
+  "missing_timing": 10,
+  "patients": 30,
+  "readings": 2700,
+  "readings_per_patient_per_day": 3,
+  "research_only": true,
+  "seed": 5632026,
+  "start_date": "2026-10-01"
+}

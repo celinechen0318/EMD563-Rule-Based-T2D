@@ -1,0 +1,6 @@
+measure,legacy,revised,note
+Eligible matched readings,1782,1782,same readings
+Total messages,887,779,different rule coverage
+Messages per 100 eligible readings,49.78,43.71,software outputs
+Nonlow glucose with low alert,4,0,glucose ≥70 mg/dL
+Over-250 reading with exercise prompt,2,0,glucose >250 mg/dL

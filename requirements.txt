@@ -1,0 +1,6 @@
+# Python 3.11+ recommended. Core evaluation/tests use the standard library.
+# Patient/research demo
+streamlit>=1.37,<2
+pandas>=2.0,<3
+# Reporting and optional policy figures
+matplotlib>=3.7,<4

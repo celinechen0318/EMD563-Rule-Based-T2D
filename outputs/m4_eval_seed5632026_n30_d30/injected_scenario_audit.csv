@@ -1,0 +1,9 @@
+reading_id,scenario_label_not_oracle,glucose_mg_dl,pushed_rule_ids,suppressed_rule_ids,logged_rule_ids
+SYN-00001-D005-R1,hypo_plus_missed,62.0,SAF-03,MED-01;BP-01,
+SYN-00002-D009-R3,confusion_plus_low,49.0,SAF-01,SAF-02,
+SYN-00003-D013-R2,marked_high_sedentary,280.0,GLU-02,,
+SYN-00004-D017-R1,above_target_plus_high_bp,205.0,BP-01,,GLU-04
+SYN-00005-D020-R1,below_target_not_hypo,94.0,GLU-01,,
+SYN-00006-D023-R2,missing_glucose,,,,DATA-01
+SYN-00007-D026-R1,repeat_bp_am,120.0,BP-01,,
+SYN-00007-D026-R2,repeat_bp_pm,120.0,,,BP-01

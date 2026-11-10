@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "figure1_rule_pushes.png": "ba7f379dd0a9eecd417a60051c93b145c1cd7d21b207bf3b54498fddb04345f3",
+    "figure2_paired_messages.png": "44a6dd0ac7b5b5c628855bf91b5d6d49517bc0d746bc2810d1f11f1ef564f139",
+    "figure3_sensitivity.png": "9517d0f88af467e486f8e7fff1cf4e67dfb3cc43e02cb8bbefc0850e42761ff7",
+    "reporting_summary.json": "5e9a78007fd9f077c69b1f11cf42abd3089b9291bfa48c526e6a832bdc6bee1d",
+    "table1_full_cohort.csv": "71fdae9d4ee72299b75dd718f43bbeb0f71ed3a8e08903a29ffdb9d2d9db79c5",
+    "table2_paired_scope.csv": "2e1d134e63b0a7b367a079f6478feae177c664ef50761b6ccaf28428acb04205"
+  },
+  "reporting_version": "m5-v1",
+  "source_manifest_sha256": "b2a2145883b47d8164fb8b943c90c04fb9a35dab49e7931737f056615b836f95"
+}

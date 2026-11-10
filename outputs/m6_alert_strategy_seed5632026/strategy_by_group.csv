@@ -1,0 +1,13 @@
+policy,health_group,patients,bp_measurements,above_target,bp_pushes,patient_days,bp_pushes_per_patient_day
+A_original,complex,11,331,290,289,330,0.8758
+A_original,healthy,10,300,225,222,300,0.74
+A_original,standard,3,90,54,53,90,0.5889
+A_original,very_complex,6,180,65,65,180,0.3611
+B_72h,complex,11,331,290,107,330,0.3242
+B_72h,healthy,10,300,225,86,300,0.2867
+B_72h,standard,3,90,54,24,90,0.2667
+B_72h,very_complex,6,180,65,30,180,0.1667
+C_pattern,complex,11,331,290,57,330,0.1727
+C_pattern,healthy,10,300,225,47,300,0.1567
+C_pattern,standard,3,90,54,14,90,0.1556
+C_pattern,very_complex,6,180,65,19,180,0.1056

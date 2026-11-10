@@ -1,0 +1,104 @@
+{
+  "above_target_pct": 70.37,
+  "bp01_share_of_all_pushed_pct": 74.79,
+  "bp_measurements": 901,
+  "bp_over_target_measurements": 634,
+  "group_summary": [
+    {
+      "above_target": 54,
+      "bp_measurements": 90,
+      "health_group": "standard",
+      "mean_diastolic": 79.74,
+      "mean_systolic": 124.82,
+      "patients": 3,
+      "pushed": 53
+    },
+    {
+      "above_target": 225,
+      "bp_measurements": 300,
+      "health_group": "healthy",
+      "mean_diastolic": 83.26,
+      "mean_systolic": 131.62,
+      "patients": 10,
+      "pushed": 222
+    },
+    {
+      "above_target": 290,
+      "bp_measurements": 331,
+      "health_group": "complex",
+      "mean_diastolic": 84.6,
+      "mean_systolic": 135.11,
+      "patients": 11,
+      "pushed": 289
+    },
+    {
+      "above_target": 65,
+      "bp_measurements": 180,
+      "health_group": "very_complex",
+      "mean_diastolic": 83.72,
+      "mean_systolic": 133.91,
+      "patients": 6,
+      "pushed": 65
+    }
+  ],
+  "hypothetical_notification_caps": {
+    "3_day_cap": {
+      "fewer_notifications": 382,
+      "group_counts": {
+        "complex": 107,
+        "healthy": 86,
+        "standard": 24,
+        "very_complex": 30
+      },
+      "interpretation": "post-hoc frequency thinning only; neither a validated clinical protocol nor independently adjudicated necessity",
+      "proportion_fewer_pct": 60.7,
+      "remaining_notifications": 247
+    },
+    "7_day_cap": {
+      "fewer_notifications": 505,
+      "group_counts": {
+        "complex": 54,
+        "healthy": 42,
+        "standard": 11,
+        "very_complex": 17
+      },
+      "interpretation": "post-hoc frequency thinning only; neither a validated clinical protocol nor independently adjudicated necessity",
+      "proportion_fewer_pct": 80.3,
+      "remaining_notifications": 124
+    }
+  },
+  "interpretation_limits": [
+    "The BP generator assumes a per-patient BP baseline and random variation; it is not calibrated to clinical data.",
+    "The standard and group-specific BP targets are software parameters, not individualized BP goals validated for these simulated profiles.",
+    "BP is measured almost exclusively once per morning. A rolling 24h cooldown cannot reduce once-daily pushes.",
+    "Post-hoc frequency thinning does not establish clinical safety; real-world monitoring, confirmation readings, and urgent exceptions require clinical review.",
+    "Retain original 629 baseline events and avoid interpreting fewer pushes as improved patient outcomes."
+  ],
+  "patient_push_distribution": {
+    "max": 30,
+    "mean": 20.97,
+    "median": 26.5,
+    "min": 0,
+    "patient_count": 30,
+    "patients_with_30": 10,
+    "patients_with_at_least_25": 16
+  },
+  "scope": "descriptive diagnosis of BP-01 alert burden in synthetic simulations",
+  "source": "M3 readings.csv joined by reading_id to M4 revised_reading_audit.csv",
+  "source_files_sha256": {
+    "m3_readings_csv": "b4945d53c55f2ffdf85bef5a5de85c75dbda0dd7a972dca15cc149d5815c6dba",
+    "m4_audit_csv": "24ed4a208da4ac53333195594327e759405e0e72a9930196fdfbb89ffe39699b",
+    "m4_summary_json": "20a1673e9728718060627a228de8301ad336e8e8e43d884bbc69733d5de9d27e"
+  },
+  "status_counts": {
+    "logged": 1,
+    "not_triggered": 267,
+    "pushed": 629,
+    "suppressed": 4
+  },
+  "trigger_channels": {
+    "both": 420,
+    "diastolic_only": 146,
+    "systolic_only": 68
+  }
+}

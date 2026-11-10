@@ -1,0 +1,10 @@
+measure,value,denominator
+Synthetic patients,30,patients
+Synthetic readings,2700,readings
+Decisions (all statuses),1248,decision records
+Pushed messages,841,messages
+Logged decisions,401,decisions
+Suppressed decisions,6,decisions
+Mean pushed per patient-day,0.9344,900 patient-days
+BP-01 share of pushed messages (%),74.8,841 pushes
+Blood glucose <70 with safety push,5/5,synthetic low readings

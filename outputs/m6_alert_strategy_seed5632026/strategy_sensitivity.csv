@@ -1,0 +1,8 @@
+variant,kind,min_hours,lookback_days,min_high_days,followup_days,reset_normal_days,bp_pushes,bp_episodes_notified,total_pushes
+B_48h,frequency,48,,,,,347,61,559
+B_96h,frequency,96,,,,,194,56,406
+B_168h,frequency,168,,,,,124,49,336
+C_followup_5d,pattern,,7,3,5,2,163,61,375
+C_followup_10d,pattern,,7,3,10,2,102,61,314
+C_confirm_2of7,pattern,,7,2,7,2,137,61,349
+C_confirm_4of7,pattern,,7,4,7,2,137,61,349

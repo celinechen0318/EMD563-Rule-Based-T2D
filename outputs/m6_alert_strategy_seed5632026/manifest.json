@@ -1,0 +1,13 @@
+{
+  "files_sha256": {
+    "REPORT_READY_FINDINGS.md": "30be8f478aa22cd8f0f94759d0ec493e405886ba5c006dd91fe515ea3a14fe0b",
+    "comparison_summary.json": "79611e5caf560612ebf87bb0ff74e038144d28a30ffcbae803a5708205ae612d",
+    "strategy_by_group.csv": "016ff6581654f786d88b63aa823bdb43f77d00df5dbdad20daaf8f67677b7cd0",
+    "strategy_by_patient.csv": "3a28bfc68618cedd906b57b463d24ea632df0152b26be760d8e5343124e0dd6d",
+    "strategy_reading_audit.csv": "ed9dd90adb101a6df84e21d8fbe6150011ba2bf5ca737502816a01c0d47e472e",
+    "strategy_sensitivity.csv": "abe3026adbac4eba5e892019457490a8311d56c38b1246cca274cc6dcd757dd3",
+    "strategy_summary.csv": "9d84557fe64a13cf07ff3e0408b6e548167179fd7d02e31639a754ef68106c6c"
+  },
+  "method": "content SHA-256 hashes exclude figure rendering to ensure cross-machine text-output reproducibility",
+  "version": "bp-alert-strategies-m6-v1"
+}

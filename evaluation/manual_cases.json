@@ -1,0 +1,647 @@
+[
+  {
+    "case_id": "V01_healthy_69",
+    "note": "Level 1 hypoglycemia.",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 69,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [
+        "SAF-03"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V02_healthy_70",
+    "note": "At 70 is below personal fasting target but not hypoglycemia.",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 70,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V03_healthy_80",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 80,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V04_very_low_53",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 53,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [
+        "SAF-02"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V05_boundary_54",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 54,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [
+        "SAF-03"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V06_complex_85",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "chronic_conditions": 3
+    },
+    "reading": {
+      "glucose_mg_dl": 85,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V07_very_complex_bedtime105",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "adl_impairments": 2
+    },
+    "reading": {
+      "glucose_mg_dl": 105,
+      "timing": "bedtime"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V08_low_missed",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 62,
+      "timing": "fasting",
+      "medication": "missed"
+    },
+    "expected": {
+      "pushed": [
+        "SAF-03"
+      ],
+      "suppressed": [
+        "MED-01"
+      ],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V09_standard_postmeal180",
+    "note": "",
+    "profile": {
+      "age": 55,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 180,
+      "timing": "postprandial_2h",
+      "activity": "sedentary"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-03"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V10_older_postmeal180",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 180,
+      "timing": "postprandial_2h",
+      "activity": "sedentary"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V11_very_complex_bedtime195",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "adl_impairments": 2
+    },
+    "reading": {
+      "glucose_mg_dl": 195,
+      "timing": "bedtime"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V12_marked_high_260",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 260,
+      "timing": "fasting",
+      "activity": "sedentary"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-02"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V13_confusion_normal",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 120,
+      "timing": "fasting",
+      "symptoms": [
+        "confused"
+      ]
+    },
+    "expected": {
+      "pushed": [
+        "SAF-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V14_dizzy_100",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 100,
+      "timing": "fasting",
+      "symptoms": [
+        "dizzy"
+      ]
+    },
+    "expected": {
+      "pushed": [
+        "SAF-04"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V15_complex_bp_at_target",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "chronic_conditions": 3
+    },
+    "reading": {
+      "glucose_mg_dl": 100,
+      "timing": "fasting",
+      "bp_systolic": 130,
+      "bp_diastolic": 78
+    },
+    "expected": {
+      "pushed": [
+        "BP-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V16_very_complex_bp_below_target",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "adl_impairments": 2
+    },
+    "reading": {
+      "glucose_mg_dl": 140,
+      "timing": "fasting",
+      "bp_systolic": 135,
+      "bp_diastolic": 85
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V17_bmi_is_not_frequent_alert",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "bmi": 32
+    },
+    "reading": {
+      "glucose_mg_dl": 100,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V18_missing_glucose",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": null,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": [
+        "DATA-01"
+      ]
+    }
+  },
+  {
+    "case_id": "V19_missed_and_high_activity",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "bmi": 32,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 200,
+      "timing": "postprandial_2h",
+      "activity": "sedentary",
+      "medication": "missed"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-03",
+        "MED-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V20_emergency_overrides_oral",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 49,
+      "timing": "fasting",
+      "symptoms": [
+        "confused",
+        "unable_to_self_treat"
+      ]
+    },
+    "expected": {
+      "pushed": [
+        "SAF-01"
+      ],
+      "suppressed": [
+        "SAF-02"
+      ],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V21_low_missed_high_bp",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 60,
+      "timing": "fasting",
+      "medication": "missed",
+      "bp_systolic": 160,
+      "bp_diastolic": 90
+    },
+    "expected": {
+      "pushed": [
+        "SAF-03"
+      ],
+      "suppressed": [
+        "MED-01",
+        "BP-01"
+      ],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V22_only_med_missed",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 100,
+      "timing": "fasting",
+      "medication": "missed"
+    },
+    "expected": {
+      "pushed": [
+        "MED-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V23_eligibility_unknown",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 200,
+      "timing": "postprandial_2h",
+      "activity": "sedentary"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": [
+        "GLU-04"
+      ]
+    }
+  },
+  {
+    "case_id": "V24_missing_timing_low",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 49,
+      "timing": null
+    },
+    "expected": {
+      "pushed": [
+        "SAF-02"
+      ],
+      "suppressed": [],
+      "logged": [
+        "DATA-01"
+      ]
+    }
+  },
+  {
+    "case_id": "V25_missing_timing_high",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 280,
+      "timing": null
+    },
+    "expected": {
+      "pushed": [
+        "GLU-02"
+      ],
+      "suppressed": [],
+      "logged": [
+        "DATA-01"
+      ]
+    }
+  },
+  {
+    "case_id": "V26_missing_glucose_symptoms",
+    "note": "",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": null,
+      "timing": "fasting",
+      "symptoms": [
+        "shaky"
+      ]
+    },
+    "expected": {
+      "pushed": [
+        "SAF-04"
+      ],
+      "suppressed": [],
+      "logged": [
+        "DATA-01"
+      ]
+    }
+  },
+  {
+    "case_id": "V27_exactly_250_not_marked",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 250,
+      "timing": "postprandial_2h",
+      "activity": "sedentary"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-03"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V28_above_250_marked",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 250.1,
+      "timing": "postprandial_2h",
+      "activity": "sedentary"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-02"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V29_complex_fasting_lower_exact",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "chronic_conditions": 3
+    },
+    "reading": {
+      "glucose_mg_dl": 90,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V30_very_complex_fasting90",
+    "note": "",
+    "profile": {
+      "age": 70,
+      "adl_impairments": 2
+    },
+    "reading": {
+      "glucose_mg_dl": 90,
+      "timing": "fasting"
+    },
+    "expected": {
+      "pushed": [
+        "GLU-01"
+      ],
+      "suppressed": [],
+      "logged": []
+    }
+  },
+  {
+    "case_id": "V31_bp_cooldown",
+    "note": "Prior BP reminder prevents second push within 24h.",
+    "profile": {
+      "age": 70
+    },
+    "reading": {
+      "glucose_mg_dl": 100,
+      "timing": "fasting",
+      "bp_systolic": 150,
+      "bp_diastolic": 90
+    },
+    "timestamp": "2026-10-02T07:00:00",
+    "history": [
+      {
+        "rule_id": "BP-01",
+        "timestamp": "2026-10-01T18:00:00"
+      }
+    ],
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": [
+        "BP-01"
+      ]
+    }
+  },
+  {
+    "case_id": "V32_activity_cooldown",
+    "note": "Two prior activity suggestions in previous 24h block third.",
+    "profile": {
+      "age": 70,
+      "activity_cleared": true
+    },
+    "reading": {
+      "glucose_mg_dl": 200,
+      "timing": "postprandial_2h",
+      "activity": "sedentary"
+    },
+    "timestamp": "2026-10-02T14:00:00",
+    "history": [
+      {
+        "rule_id": "GLU-03",
+        "timestamp": "2026-10-01T18:00:00"
+      },
+      {
+        "rule_id": "GLU-03",
+        "timestamp": "2026-10-02T07:00:00"
+      }
+    ],
+    "expected": {
+      "pushed": [],
+      "suppressed": [],
+      "logged": [
+        "GLU-03"
+      ]
+    }
+  }
+]

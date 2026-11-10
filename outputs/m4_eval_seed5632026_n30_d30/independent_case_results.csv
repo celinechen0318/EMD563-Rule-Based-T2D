@@ -1,0 +1,33 @@
+case_id,pass,expected_pushed,observed_pushed,expected_suppressed,observed_suppressed,expected_logged,observed_logged,case_note
+V01_healthy_69,1,SAF-03,SAF-03,,,,,Level 1 hypoglycemia.
+V02_healthy_70,1,GLU-01,GLU-01,,,,,At 70 is below personal fasting target but not hypoglycemia.
+V03_healthy_80,1,,,,,,,
+V04_very_low_53,1,SAF-02,SAF-02,,,,,
+V05_boundary_54,1,SAF-03,SAF-03,,,,,
+V06_complex_85,1,GLU-01,GLU-01,,,,,
+V07_very_complex_bedtime105,1,GLU-01,GLU-01,,,,,
+V08_low_missed,1,SAF-03,SAF-03,MED-01,MED-01,,,
+V09_standard_postmeal180,1,GLU-03,GLU-03,,,,,
+V10_older_postmeal180,1,,,,,,,
+V11_very_complex_bedtime195,1,,,,,,,
+V12_marked_high_260,1,GLU-02,GLU-02,,,,,
+V13_confusion_normal,1,SAF-01,SAF-01,,,,,
+V14_dizzy_100,1,SAF-04,SAF-04,,,,,
+V15_complex_bp_at_target,1,BP-01,BP-01,,,,,
+V16_very_complex_bp_below_target,1,,,,,,,
+V17_bmi_is_not_frequent_alert,1,,,,,,,
+V18_missing_glucose,1,,,,,DATA-01,DATA-01,
+V19_missed_and_high_activity,1,GLU-03;MED-01,GLU-03;MED-01,,,,,
+V20_emergency_overrides_oral,1,SAF-01,SAF-01,SAF-02,SAF-02,,,
+V21_low_missed_high_bp,1,SAF-03,SAF-03,BP-01;MED-01,BP-01;MED-01,,,
+V22_only_med_missed,1,MED-01,MED-01,,,,,
+V23_eligibility_unknown,1,,,,,GLU-04,GLU-04,
+V24_missing_timing_low,1,SAF-02,SAF-02,,,DATA-01,DATA-01,
+V25_missing_timing_high,1,GLU-02,GLU-02,,,DATA-01,DATA-01,
+V26_missing_glucose_symptoms,1,SAF-04,SAF-04,,,DATA-01,DATA-01,
+V27_exactly_250_not_marked,1,GLU-03,GLU-03,,,,,
+V28_above_250_marked,1,GLU-02,GLU-02,,,,,
+V29_complex_fasting_lower_exact,1,,,,,,,
+V30_very_complex_fasting90,1,GLU-01,GLU-01,,,,,
+V31_bp_cooldown,1,,,,,BP-01,BP-01,Prior BP reminder prevents second push within 24h.
+V32_activity_cooldown,1,,,,,GLU-03,GLU-03,Two prior activity suggestions in previous 24h block third.

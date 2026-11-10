@@ -1,0 +1,9 @@
+reading_id,patient_id,scenario,source
+SYN-00001-D005-R1,SYN-00001,hypo_plus_missed,deliberate_injection_not_gold_standard
+SYN-00002-D009-R3,SYN-00002,confusion_plus_low,deliberate_injection_not_gold_standard
+SYN-00003-D013-R2,SYN-00003,marked_high_sedentary,deliberate_injection_not_gold_standard
+SYN-00004-D017-R1,SYN-00004,above_target_plus_high_bp,deliberate_injection_not_gold_standard
+SYN-00005-D020-R1,SYN-00005,below_target_not_hypo,deliberate_injection_not_gold_standard
+SYN-00006-D023-R2,SYN-00006,missing_glucose,deliberate_injection_not_gold_standard
+SYN-00007-D026-R1,SYN-00007,repeat_bp_am,deliberate_injection_not_gold_standard
+SYN-00007-D026-R2,SYN-00007,repeat_bp_pm,deliberate_injection_not_gold_standard

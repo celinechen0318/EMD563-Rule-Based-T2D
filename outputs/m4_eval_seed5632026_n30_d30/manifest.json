@@ -1,0 +1,11 @@
+{
+  "evaluation_version": "evaluation-m4-v1",
+  "files_sha256": {
+    "independent_case_results.csv": "59743410253916079a4213e70e04654ea613ade91a205659228980ff3b0fafdb",
+    "injected_scenario_audit.csv": "f5030c486ea6b85c2cd5041e84447c45e0d850cc582914869b8a61193aebee4f",
+    "paired_legacy_comparison.csv": "be7611dc6f008f0c2da72e51e48064836fe39219080c7be42bde9d59fb242a2d",
+    "revised_reading_audit.csv": "24ed4a208da4ac53333195594327e759405e0e72a9930196fdfbb89ffe39699b",
+    "sensitivity_summary.csv": "057f9bfdf4f219dcd5919acc73d633b93e342097435ec496f0f2f98f60a239be",
+    "summary.json": "20a1673e9728718060627a228de8301ad336e8e8e43d884bbc69733d5de9d27e"
+  }
+}

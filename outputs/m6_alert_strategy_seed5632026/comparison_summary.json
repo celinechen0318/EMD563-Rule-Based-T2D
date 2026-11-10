@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "frozen_source_counts": {
+      "all_pushes": 841,
+      "bp_above_target": 634,
+      "bp_measurements": 901,
+      "bp_pushes": 629,
+      "fixed_high_priority_glucose_or_symptom_alerts": 10,
+      "non_bp_pushes": 212,
+      "readings": 2700
+    },
+    "inputs": {
+      "m3_dir": "outputs/m3_seed5632026_n30_d30",
+      "m4_dir": "outputs/m4_eval_seed5632026_n30_d30"
+    },
+    "interpretation": [
+      "Same frozen 30-person, 30-day synthetic cohort; original BP thresholds not modified.",
+      "A reproduces historical BP-01 statuses; B and C re-evaluate BP notification delivery on every above-target measurement.",
+      "Original higher-priority safety suppressions and all non-BP decisions are held fixed.",
+      "B is a hypothetical 72-hour cooldown; C sends one episode-initial message and periodic follow-ups only when at least 3 distinct above-target measurement dates occur within 7 days, with a 7-day gap. Two successive normal-measurement dates reset an episode.",
+      "A 30-day synthetic replay cannot establish whether fewer reminders are clinically safe, actionable, or reduce real patient cognitive burden.",
+      "No urgent hypertensive-crisis safety rules or associated symptom triage are implemented/validated. No patient-facing deployment of B or C is supported.",
+      "Because non-BP decisions are frozen, the shadow comparison is not a fully integrated re-run of the clinical engine."
+    ],
+    "policies": {
+      "A_original": {
+        "kind": "original"
+      },
+      "B_72h": {
+        "kind": "frequency",
+        "min_hours": 72
+      },
+      "C_pattern": {
+        "followup_days": 7,
+        "kind": "pattern",
+        "lookback_days": 7,
+        "min_high_days": 3,
+        "reset_normal_days": 2
+      }
+    },
+    "research_only": true,
+    "source_sha256": {
+      "m3_readings_csv": "b4945d53c55f2ffdf85bef5a5de85c75dbda0dd7a972dca15cc149d5815c6dba",
+      "m4_audit_csv": "24ed4a208da4ac53333195594327e759405e0e72a9930196fdfbb89ffe39699b",
+      "m4_summary_json": "20a1673e9728718060627a228de8301ad336e8e8e43d884bbc69733d5de9d27e"
+    },
+    "version": "bp-alert-strategies-m6-v1"
+  },
+  "strategies": [
+    {
+      "above_target_measurements": 634,
+      "all_message_pushes_per_patient_day": 0.9344,
+      "baseline_priority_suppression_preserved": true,
+      "bp_distinct_days_pushed": 629,
+      "bp_episodes": 61,
+      "bp_episodes_with_at_least_one_push": 61,
+      "bp_logged": 1,
+      "bp_measurements": 901,
+      "bp_priority_suppressed": 4,
+      "bp_pushes": 629,
+      "bp_pushes_per_patient_day": 0.6989,
+      "bp_repeat_pushes_within_episode": 568,
+      "bp_unalerted_episodes": 0,
+      "days_with_any_message_push": 674,
+      "fixed_high_priority_glucose_or_symptom_alerts": 10,
+      "max_bp_pushes_per_patient": 30,
+      "mean_first_alert_lag_days": 0.0,
+      "median_bp_pushes_per_patient": 26.5,
+      "model_scope": "research notification shadow-replay, not clinical safety/efficacy assessment",
+      "nonbp_pushed_unchanged": 212,
+      "patient_days": 900,
+      "patients": 30,
+      "patients_with_25_or_more_bp_pushes": 16,
+      "patients_with_bp_elevation_but_no_push": 0,
+      "policy": "A_original",
+      "total_pushes_including_fixed_nonbp": 841
+    },
+    {
+      "above_target_measurements": 634,
+      "all_message_pushes_per_patient_day": 0.51,
+      "baseline_priority_suppression_preserved": true,
+      "bp_distinct_days_pushed": 247,
+      "bp_episodes": 61,
+      "bp_episodes_with_at_least_one_push": 61,
+      "bp_logged": 383,
+      "bp_measurements": 901,
+      "bp_priority_suppressed": 4,
+      "bp_pushes": 247,
+      "bp_pushes_per_patient_day": 0.2744,
+      "bp_repeat_pushes_within_episode": 186,
+      "bp_unalerted_episodes": 0,
+      "days_with_any_message_push": 375,
+      "fixed_high_priority_glucose_or_symptom_alerts": 10,
+      "max_bp_pushes_per_patient": 10,
+      "mean_first_alert_lag_days": 0.0,
+      "median_bp_pushes_per_patient": 10.0,
+      "model_scope": "research notification shadow-replay, not clinical safety/efficacy assessment",
+      "nonbp_pushed_unchanged": 212,
+      "patient_days": 900,
+      "patients": 30,
+      "patients_with_25_or_more_bp_pushes": 0,
+      "patients_with_bp_elevation_but_no_push": 0,
+      "policy": "B_72h",
+      "total_pushes_including_fixed_nonbp": 459
+    },
+    {
+      "above_target_measurements": 634,
+      "all_message_pushes_per_patient_day": 0.3878,
+      "baseline_priority_suppression_preserved": true,
+      "bp_distinct_days_pushed": 137,
+      "bp_episodes": 61,
+      "bp_episodes_with_at_least_one_push": 61,
+      "bp_logged": 493,
+      "bp_measurements": 901,
+      "bp_priority_suppressed": 4,
+      "bp_pushes": 137,
+      "bp_pushes_per_patient_day": 0.1522,
+      "bp_repeat_pushes_within_episode": 76,
+      "bp_unalerted_episodes": 0,
+      "days_with_any_message_push": 279,
+      "fixed_high_priority_glucose_or_symptom_alerts": 10,
+      "max_bp_pushes_per_patient": 6,
+      "mean_first_alert_lag_days": 0.0,
+      "median_bp_pushes_per_patient": 5.0,
+      "model_scope": "research notification shadow-replay, not clinical safety/efficacy assessment",
+      "nonbp_pushed_unchanged": 212,
+      "patient_days": 900,
+      "patients": 30,
+      "patients_with_25_or_more_bp_pushes": 0,
+      "patients_with_bp_elevation_but_no_push": 0,
+      "policy": "C_pattern",
+      "total_pushes_including_fixed_nonbp": 349
+    }
+  ]
+}

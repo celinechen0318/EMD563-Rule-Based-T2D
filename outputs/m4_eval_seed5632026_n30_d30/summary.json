@@ -1,0 +1,141 @@
+{
+  "case_verification": {
+    "cases": 32,
+    "failed_case_ids": [],
+    "passed": 32
+  },
+  "evaluation_version": "evaluation-m4-v1",
+  "generator_version": "synthetic-m3-v1",
+  "limitations": [
+    "Hand-authored expected rules test implementation against research specification, not external clinical correctness.",
+    "Synthetic cohort is not empirically calibrated or representative. No clinical accuracy or causal effect can be inferred.",
+    "Generator scenario labels are deliberately excluded from the hand-authored oracle.",
+    "Legacy input requires an explicit lossy compatibility adapter; timing/feature omissions and action differences limit fair interpretation.",
+    "Missing glucose and bedtime are excluded from paired comparison (but retained in full revised-system summary).",
+    "Rules do not adjust medication, infer treatment effect, or issue clinical exercise clearance.",
+    "Sensitivity configurations vary multiple synthetic assumptions only in named scenarios; shifts describe simulation dependence."
+  ],
+  "new_rule_summary": {
+    "days": 30,
+    "decision_records": 1248,
+    "emergency_symptom_readings": 1,
+    "emergency_symptom_with_SAF01_push": 1,
+    "injected_scenario_labels": 8,
+    "low_and_missed_med_both_pushed": 0,
+    "low_glucose_readings_under_70": 5,
+    "low_glucose_readings_with_safety_push": 5,
+    "low_glucose_rule_coverage_pct": 100.0,
+    "missing_glucose_readings": 17,
+    "missing_glucose_with_DATA01_log": 17,
+    "nonlow_glucose_with_low_rule_push": 0,
+    "over_250_readings": 5,
+    "over_250_with_exercise_push": 0,
+    "patient_days": 900,
+    "patients": 30,
+    "pushed_messages": 841,
+    "pushed_per_patient_day_mean": 0.9344,
+    "pushed_per_patient_day_p95": 2,
+    "readings": 2700,
+    "readings_with_any_push": 781,
+    "rules": {
+      "BP-01": {
+        "logged": 1,
+        "pushed": 629,
+        "suppressed": 4
+      },
+      "DATA-01": {
+        "logged": 27
+      },
+      "GLU-01": {
+        "pushed": 16
+      },
+      "GLU-02": {
+        "pushed": 5
+      },
+      "GLU-03": {
+        "logged": 6,
+        "pushed": 89
+      },
+      "GLU-04": {
+        "logged": 367
+      },
+      "MED-01": {
+        "pushed": 97,
+        "suppressed": 1
+      },
+      "SAF-01": {
+        "pushed": 1
+      },
+      "SAF-02": {
+        "suppressed": 1
+      },
+      "SAF-03": {
+        "pushed": 4
+      }
+    },
+    "scope": "descriptive synthetic implementation evaluation, not clinical validation",
+    "seed": 5632026,
+    "status_counts": {
+      "logged": 401,
+      "pushed": 841,
+      "suppressed": 6
+    }
+  },
+  "paired_legacy_comparison": {
+    "all_input_readings": 2700,
+    "comparison_type": "paired software-output behavior, NOT clinical safety/accuracy",
+    "eligibility": "nonmissing glucose AND timing in {fasting, postprandial_2h}",
+    "excluded_readings": {
+      "missing_glucose": 17,
+      "timing_unavailable_or_outside_common_scope": 901
+    },
+    "glucose_at_least_70_count": 1778,
+    "legacy_low_alert_with_glucose_at_least_70": 4,
+    "legacy_messages": 887,
+    "legacy_messages_per_100_readings": 49.78,
+    "legacy_messages_per_patient_day_mean": 0.9856,
+    "legacy_messages_per_patient_day_p95": 3,
+    "legacy_over250_with_walk_prompt": 2,
+    "legacy_readings_with_message": 749,
+    "legacy_streak_medication_messages": 61,
+    "legacy_under70_with_low_alert": 4,
+    "legacy_weight_goal_messages": 353,
+    "low_glucose_under_70_count": 4,
+    "matched_patient_days": 900,
+    "matched_readings": 1782,
+    "not_compared": [
+      "bedtime target logic",
+      "missing glucose/time handling",
+      "true clinician-confirmed activity eligibility",
+      "symptoms absent from legacy input",
+      "serum insulin when missing (legacy internal default 0)",
+      "real medication doses/adherence and clinical outcomes"
+    ],
+    "over250_count": 5,
+    "revised_low_alert_with_glucose_at_least_70": 0,
+    "revised_messages_per_100_readings": 43.71,
+    "revised_messages_per_patient_day_mean": 0.8656,
+    "revised_messages_per_patient_day_p95": 2,
+    "revised_over250_with_exercise_prompt": 0,
+    "revised_pushed_messages": 779,
+    "revised_readings_with_push": 720,
+    "revised_under70_with_low_or_emergency_alert": 4
+  },
+  "primary_config": {
+    "days": 30,
+    "group_mix": [
+      0.1,
+      0.35,
+      0.35,
+      0.2
+    ],
+    "inject_scenarios": true,
+    "missing_glucose_probability": 0.008,
+    "missing_timing_probability": 0.004,
+    "patients": 30,
+    "seed": 5632026,
+    "start_date": "2026-10-01"
+  },
+  "rule_version": "core-m1-2026-10-13",
+  "sensitivity_runs": 6
+}
