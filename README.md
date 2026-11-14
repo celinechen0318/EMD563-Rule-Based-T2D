@@ -1,8 +1,10 @@
-# EMD 563 — Rule-Based Digital Diabetes Intervention
+# Rule-Based Digital Diabetes Intervention
+
+**EMD 600 Independent Study · November 2026**
 
 **Development and Simulation-Based Evaluation of a Rule-Based Digital Intervention Framework for Older Adults with Type 2 Diabetes**
 
-[Research report (PDF)](paper/EMD563_ResearchReport.pdf) · [Reproduction details](docs/REPRODUCING_RESULTS.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Results summary](docs/RESULTS_AT_A_GLANCE.md)
+[Research report (PDF)](paper/EMD600_ResearchReport.pdf) · [Reproduction details](docs/REPRODUCING_RESULTS.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Results summary](docs/RESULTS_AT_A_GLANCE.md)
 
 > **Research prototype — not for clinical use.** All patient profiles and measurements are synthetic. The rules and messages have not been independently clinically validated. No patient outcomes, cognitive-burden effects, or real-world safety outcomes were evaluated.
 
@@ -17,7 +19,15 @@ This independent study develops and tests a **transparent Python rule engine** t
 - An **offline** comparison of three routine blood pressure notification strategies: **Policy A** (24-hour cooldown, baseline), **Policy B** (72-hour cooldown), and **Policy C** (episode-based follow-up).
 - A Streamlit research demonstration that displays selected synthetic scenarios and saved simulation results.
 
-The baseline study uses **30 synthetic patients × 30 days = 2,700 health records**, with seed `5632026`. There are **901 BP observations**. Policies B and C are **research-only replay analyses**, not active policies in the patient-facing demo. The study does not include an LLM.
+The baseline study uses **30 synthetic patients × 30 days = 2,700 health records**, with seed `5632026`. There are **901 BP observations**. Policies B and C are **research-only replay analyses**, not active policies in the patient-facing demo. The evaluated system uses fixed message templates and does not implement an LLM or QLoRA fine-tuning.
+
+### Clinical rationale and conservative rule design
+
+The health-status grouping and selected glucose and blood pressure targets were **informed by the ADA Standards of Care in Diabetes—2026**. Published studies of health-status differences and glycemic variability in older adults with type 2 diabetes provide additional context for the synthetic scenarios. The program uses **simplified research rules** and study-defined assumptions; the synthetic measurements were **not calibrated to real patient trajectories**.
+
+The engine gives higher priority to hypoglycemia and emergency-related messages than to routine reminders. Because the available simulated fields cannot support a full clinical exercise assessment, a gentle activity suggestion is considered only when glucose is **above the patient's programmed target but no higher than 250 mg/dL**, the patient is sedentary, no symptoms are recorded, and the synthetic activity eligibility flag is true. The **250 mg/dL limit is a precautionary condition for automated messaging**, not a claim that exercise is necessarily unsafe above that value or a universally prescribed clinical cutoff.
+
+Blood pressure notification cooldowns and episode definitions are **experimental software settings** used to compare reminder frequency and algorithm-defined episode coverage. They are not clinical follow-up schedules.
 
 ## 2. Main results
 
@@ -30,7 +40,7 @@ The baseline study uses **30 synthetic patients × 30 days = 2,700 health record
 | Change from A | B: 60.7% fewer; C: 78.2% fewer |
 | Algorithm-defined elevated-BP episodes with ≥1 notification | 61/61 under each main policy |
 
-The episode definitions and notification coverage are **software-defined**; these numbers do **not** establish a clinically optimal strategy or patient benefit. See the [report](paper/EMD563_ResearchReport.pdf) for full methods, limitations, and figures.
+The episode definitions and notification coverage are **software-defined**; these numbers do **not** establish a clinically optimal strategy or patient benefit. See the [report](paper/EMD600_ResearchReport.pdf) for full methods, limitations, and figures.
 
 ## 3. Repository structure
 
@@ -59,7 +69,7 @@ EMD563-Rule-Based-T2D/
 │   └── verify_saved_results.py     # Check included, frozen result counts
 ├── tests/                          # Automated rule, simulation and interface tests
 ├── outputs/                        # Frozen synthetic inputs, data tables and plots
-├── paper/                           # Completed research report (PDF)
+├── paper/                           # Final EMD600 research report (PDF)
 ├── docs/                            # File guide, results, reproducibility and demo notes
 ├── .github/workflows/tests.yml     # GitHub Actions test workflow
 ├── .gitignore                       # Excludes temporary files and regenerated output
@@ -88,7 +98,7 @@ EMD563-Rule-Based-T2D/
 
 **Requirements:** Python 3.11 or 3.12, with packages listed in `requirements.txt`. Python's standard library is sufficient for the core evaluation; `matplotlib` supports the report figures and `streamlit`/`pandas` support the UI.
 
-You may use an **Conda environment**;  For example, if your environment is already named `emd563`:
+You may use an **Conda environment**. For example, if your environment is already named `emd563`:
 
 ```bash
 conda activate emd563
@@ -177,10 +187,18 @@ The exact figures shown in the **research report PDF** are part of the report. A
 - The 32 verification cases confirm matching **predefined software outputs**, not independent clinical safety.
 - The 1,782-record earlier/revised comparison is descriptive; the engines do not share identical rule sets or input fields.
 - Episode coverage is algorithm-defined; 61/61 notified episodes does not mean that every clinically important event is captured.
-- No real patients, usability study, or clinical outcome evaluation were included. The model is **rule-based**, with fixed text templates and **no LLM**.
+- No real patients, usability study, or clinical outcome evaluation were included. The intervention is **rule-based**, with fixed text templates and **no implemented LLM**.
+- The conservative activity conditions and notification schedules were **not independently reviewed for clinical appropriateness** and should not be used to guide patient care.
 
 ## 8. Research report and citation
 
-For the full study, including the ADA references, Methods, Results, Discussion, and limitations, see [EMD563_ResearchReport.pdf](paper/EMD563_ResearchReport.pdf).
+For the full study, including the ADA references, Methods, Results, Discussion, and limitations, see [EMD600_ResearchReport.pdf](paper/EMD600_ResearchReport.pdf).
 
-Suggested reference until a publication record is available: *Development and Simulation-Based Evaluation of a Rule-Based Digital Intervention Framework for Older Adults with Type 2 Diabetes* (2026), EMD 563 independent-study research report. No journal acceptance or DOI is claimed.
+Suggested reference until a publication record is available: *Development and Simulation-Based Evaluation of a Rule-Based Digital Intervention Framework for Older Adults with Type 2 Diabetes* (2026), EMD 600 independent-study research report. No journal acceptance or DOI is claimed.
+
+
+## 9. AI use disclosure
+
+ChatGPT (OpenAI) was used as an assistive tool for Python code development and debugging, project documentation, and drafting and revising parts of the research report. The author reviewed the implemented rules, simulation results, and references and is responsible for the final research content.
+
+**No large language model (LLM) or QLoRA fine-tuning was implemented in the evaluated intervention.** All patient-facing messages in this study were produced from predefined Python rules and fixed text templates. AI-assisted research development should not be confused with an AI-driven patient intervention.
