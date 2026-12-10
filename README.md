@@ -32,6 +32,7 @@ Blood pressure notification cooldowns and episode definitions are **experimental
 ## Video Demonstration
 
 The video below demonstrates the Streamlit research prototype.
+
 https://github.com/user-attachments/assets/b7567eee-bab2-4849-8a2f-77d4b9a44bbc
 
 The video shows the patient-facing interface, selected synthetic patient scenarios, and the simulation results. This is a research prototype using synthetic data and is not intended for clinical use.
