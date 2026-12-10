@@ -4,7 +4,7 @@
 
 **Development and Simulation-Based Evaluation of a Rule-Based Digital Intervention Framework for Older Adults with Type 2 Diabetes**
 
-[Research report (PDF)](paper/EMD600_ResearchReport.pdf) · [Reproduction details](docs/REPRODUCING_RESULTS.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Results summary](docs/RESULTS_AT_A_GLANCE.md)
+[Research report (PDF)](paper/EMD600_ResearchReport.pdf) · [Video demonstration](demo/EMD563_demo.mp4) · [Reproduction details](docs/REPRODUCING_RESULTS.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Results summary](docs/RESULTS_AT_A_GLANCE.md)
 
 > **Research prototype — not for clinical use.** All patient profiles and measurements are synthetic. The rules and messages have not been independently clinically validated. No patient outcomes, cognitive-burden effects, or real-world safety outcomes were evaluated.
 
@@ -28,6 +28,14 @@ The health-status grouping and selected glucose and blood pressure targets were 
 The engine gives higher priority to hypoglycemia and emergency-related messages than to routine reminders. Because the available simulated fields cannot support a full clinical exercise assessment, a gentle activity suggestion is considered only when glucose is **above the patient's programmed target but no higher than 250 mg/dL**, the patient is sedentary, no symptoms are recorded, and the synthetic activity eligibility flag is true. The **250 mg/dL limit is a precautionary condition for automated messaging**, not a claim that exercise is necessarily unsafe above that value or a universally prescribed clinical cutoff.
 
 Blood pressure notification cooldowns and episode definitions are **experimental software settings** used to compare reminder frequency and algorithm-defined episode coverage. They are not clinical follow-up schedules.
+
+## Video Demonstration
+
+A recorded demonstration of the Streamlit research prototype is available below.
+
+[Watch the video demonstration](demo/EMD563_demo.mp4)
+
+The video shows the patient-facing interface, selected synthetic patient scenarios, and the simulation results. This is a research prototype using synthetic data and is not intended for clinical use.
 
 ## 2. Main results
 
@@ -70,6 +78,7 @@ EMD563-Rule-Based-T2D/
 ├── tests/                          # Automated rule, simulation and interface tests
 ├── outputs/                        # Frozen synthetic inputs, data tables and plots
 ├── paper/                           # Final EMD600 research report (PDF)
+├── demo/                           # Recorded Streamlit demonstration (demo.mp4)
 ├── docs/                            # File guide, results, reproducibility and demo notes
 ├── .github/workflows/tests.yml     # GitHub Actions test workflow
 ├── .gitignore                       # Excludes temporary files and regenerated output
